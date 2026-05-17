@@ -4,6 +4,8 @@
 node_modules/
 .env
 
+if670*.json
+
 # Expo
 .expo/
 dist/

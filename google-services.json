@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "208752011153",
+    "project_id": "if670-week-12-notifications",
+    "storage_bucket": "if670-week-12-notifications.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:208752011153:android:74d37ef80c6f0e93395c30",
+        "android_client_info": {
+          "package_name": "com.if670.week12notifications"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBmWPz0e4yTeKAdIthH-xr2TYwOwI9IxL8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:208752011153:android:64b5e20335ed9540395c30",
+        "android_client_info": {
+          "package_name": "com.rafpo.week10"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBmWPz0e4yTeKAdIthH-xr2TYwOwI9IxL8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
